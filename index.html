@@ -3,28 +3,122 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Welcome</title>
+  <title>Time Tracker Pro & Lite</title>
   <style>
-    body {
-      font-family: sans-serif;
-      text-align: center;
-      padding: 2em;
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
-    a {
-      display: inline-block;
-      margin-top: 1em;
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: #f7fafc;
+      color: #2d3748;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    header p {
       font-size: 1.2em;
-      color: #007acc;
+      opacity: 0.9;
+    }
+
+    .features {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .features h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #4a5568;
+      text-align: center;
+    }
+
+    .features ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .features li {
+      background: white;
+      margin-bottom: 15px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    .cta {
+      text-align: center;
+      margin: 40px 0;
+    }
+
+    .cta a {
+      background: #667eea;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 1.1em;
+    }
+
+    .cta a:hover {
+      background: #5a67d8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #718096;
+    }
+
+    footer a {
+      color: #667eea;
       text-decoration: none;
     }
-    a:hover {
+
+    footer a:hover {
       text-decoration: underline;
     }
   </style>
 </head>
 <body>
-  <h1>Welcome to Our App</h1>
-  <p>This is the landing page for our app.</p>
-  <a href="privacy.html">View our Privacy Policy</a>
+  <header>
+    <h1>Time Tracker Pro & Lite</h1>
+    <p>Simple, powerful time and expense tracking—fully offline, fully yours.</p>
+  </header>
+
+  <section class="features">
+    <h2>Why Choose Our Apps?</h2>
+    <ul>
+      <li><strong>No accounts, no logins.</strong> Your data stays on your device.</li>
+      <li><strong>Track time and expenses</strong> with precision and ease.</li>
+      <li><strong>Export to CSV</strong> for accounting, reporting, or backups.</li>
+      <li><strong>Works offline.</strong> No internet required, ever.</li>
+      <li><strong>Pro version</strong> includes database backup and restore.</li>
+    </ul>
+  </section>
+
+  <div class="cta">
+    <a href="https://play.google.com/store/apps/details?id=your.app.id">Get it on Google Play</a>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Dyconn Solutions. <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
 </body>
 </html>
